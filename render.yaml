@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: bullex-backend
+    env: node
+    plan: free
+    buildCommand: "npm install"
+    startCommand: "npm start"
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: ROBOT_KEY
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: PYTHON_PATH
+        value: python3
